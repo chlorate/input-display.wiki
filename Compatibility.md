@@ -3,7 +3,10 @@ Controller support depends on which browser you use.
 ## Browsers
 
 * Chrome
-  * Works best. No known issues.
+  * Works best.
+  * Turn off hardware acceleration in Chrome's settings if OBS window capture doesn't work.
+* OBS browser source
+  * Same as Chrome except one issue: you cannot save (download) config files from the browser source. You can open files, so you can create your config in a normal browser and then load it into the browser source.
 * Firefox
   * Misses inputs when mashing fast, but otherwise works.
   * Spotty detection of d-pad buttons depending on how the controller's d-pad is represented. If the d-pad is represented as a "Point of View Hat" in Windows, Firefox maps the d-pad to buttons which don't seem to detect presses.
