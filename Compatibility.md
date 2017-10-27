@@ -11,7 +11,10 @@ Controller support depends on which browser you use.
   * Misses inputs when mashing fast, but otherwise works.
   * Spotty detection of d-pad buttons depending on how the controller's d-pad is represented. If the d-pad is represented as a "Point of View Hat" in Windows, Firefox maps the d-pad to buttons which don't seem to detect presses.
 * Edge
-  * Untested. Might only detect controllers with a "standard" mapping (Xbox 360 or similar).
+  * Not recommended.
+  * Font shadow isn't draw due to lacking SVG support.
+  * Label positions are misaligned due to lack of support for SVG `dominant-baseline`.
+  * Controllers untested. Might only detect controllers with a "standard" mapping (Xbox 360 or similar).
 
 ## Controllers
 
