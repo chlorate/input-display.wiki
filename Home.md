@@ -6,7 +6,9 @@
    - Set the FPS to the same FPS you use for streaming.
    - Remove the default Custom CSS and leave it empty.
 
-2. The input display needs to be configured. Right-click on the source and choose Interact. This will open a window where you can access the input display's menu and its configuration. If you already have a config file saved, you can simply open it here.
+2. The input display needs to be configured. Right-click on the source and choose Interact. This will open a window where you can access the input display's menu and change its settings. If you already have a config file saved, you can simply load it here.
+
+   **Note:** If you want to change settings via the browser source, note there is currently [a bug with OBS v22](https://obsproject.com/mantis/view.php?id=1271) that causes a visual glitch when using any dropdown fields.
 
 3. The source needs to be cropped. Right-click on the source and choose Filters. Add a Crop/Pad filter and adjust it to crop out the menu.
 
